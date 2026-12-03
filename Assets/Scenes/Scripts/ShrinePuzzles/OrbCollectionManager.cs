@@ -8,10 +8,7 @@ public class OrbCollectionManager : MonoBehaviour
 
     public const int MaxOrbs = 5;
 
-    [Header("Orb Counter UI")]
     [SerializeField] private TMP_Text orbCounterText;
-
-    [Header("Orb Collection Audio")]
     [SerializeField] private AudioSource orbCollectAudioSource;
     [SerializeField] private AudioClip orbCollectSound;
 
@@ -40,7 +37,6 @@ public class OrbCollectionManager : MonoBehaviour
 
         CollectedOrbs++;
 
-        // Play collection sound
         if (orbCollectAudioSource != null && orbCollectSound != null)
         {
             orbCollectAudioSource.PlayOneShot(orbCollectSound);
@@ -58,14 +54,6 @@ public class OrbCollectionManager : MonoBehaviour
         if (orbCounterText != null)
         {
             orbCounterText.text = "Orbs: " + CollectedOrbs + "/" + MaxOrbs;
-        }
-    }
-
-    private void OnDestroy()
-    {
-        if (Instance == this)
-        {
-            Instance = null;
         }
     }
 }

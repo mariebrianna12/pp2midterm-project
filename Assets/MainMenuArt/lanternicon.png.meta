@@ -1,0 +1,795 @@
+fileFormatVersion: 2
+guid: 4c5ae98fb91c185408a251a4cd0fbc98
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4001241837686342987
+    second: lanternicon_0
+  - first:
+      213: -5640038069731199786
+    second: lanternicon_1
+  - first:
+      213: 3925936023720350883
+    second: lanternicon_2
+  - first:
+      213: -3573874625218513855
+    second: lanternicon_3
+  - first:
+      213: -8398205735534988062
+    second: lanternicon_4
+  - first:
+      213: 1178822481614378073
+    second: lanternicon_5
+  - first:
+      213: 2719204214149643719
+    second: lanternicon_6
+  - first:
+      213: -3729966951237155925
+    second: lanternicon_7
+  - first:
+      213: 954923659142186086
+    second: lanternicon_8
+  - first:
+      213: 2794385360884362073
+    second: lanternicon_9
+  - first:
+      213: 4235902659822550151
+    second: lanternicon_10
+  - first:
+      213: -5629485704892208204
+    second: lanternicon_11
+  - first:
+      213: -730028820633381
+    second: lanternicon_12
+  - first:
+      213: 4042144936262769258
+    second: lanternicon_13
+  - first:
+      213: -6984174528736834389
+    second: lanternicon_14
+  - first:
+      213: -5434737194807513475
+    second: lanternicon_15
+  - first:
+      213: 1482505536626671352
+    second: lanternicon_16
+  - first:
+      213: -7361487600309419464
+    second: lanternicon_17
+  - first:
+      213: -2336809229658266177
+    second: lanternicon_18
+  - first:
+      213: -4460199889132196550
+    second: lanternicon_19
+  - first:
+      213: -1093436797459634278
+    second: lanternicon_20
+  - first:
+      213: -7141902818293812243
+    second: lanternicon_21
+  - first:
+      213: -3256253040758909008
+    second: lanternicon_22
+  - first:
+      213: -7159604865607034595
+    second: lanternicon_23
+  - first:
+      213: -8756359206628490471
+    second: lanternicon_24
+  - first:
+      213: 6379387055780996914
+    second: lanternicon_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lanternicon_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1172
+        height: 1294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45c9bb7044478730800000000000000
+      internalID: 4001241837686342987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_1
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 770
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4fdfdf14f8ab1b0800000000000000
+      internalID: -5640038069731199786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_2
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 773
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4d2c8530abb7630800000000000000
+      internalID: 3925936023720350883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_3
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 739
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144711ca6fb076ec0800000000000000
+      internalID: -3573874625218513855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_4
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 728
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4f9ce0164937b80800000000000000
+      internalID: -8398205735534988062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_5
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 633
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9549ed52dc40c5010800000000000000
+      internalID: 1178822481614378073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_6
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 631
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd722863dd8cb520800000000000000
+      internalID: 2719204214149643719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_7
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 609
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3009fe1de7c3cc0800000000000000
+      internalID: -3729966951237155925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_8
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 594
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66449c23202904d00800000000000000
+      internalID: 954923659142186086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_9
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 370
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b60113ea6a7c620800000000000000
+      internalID: 2794385360884362073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_10
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 358
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78cfaddb603f8ca30800000000000000
+      internalID: 4235902659822550151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_11
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 309
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bba2c3e39c00e1b0800000000000000
+      internalID: -5629485704892208204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_12
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 336
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8687bea086dfff0800000000000000
+      internalID: -730028820633381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_13
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 322
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a16904765981830800000000000000
+      internalID: 4042144936262769258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 294
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac4f45154a331f90800000000000000
+      internalID: -6984174528736834389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_15
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 298
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e25e7d05fe394b0800000000000000
+      internalID: -5434737194807513475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_16
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 264
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8febe205eeae29410800000000000000
+      internalID: 1482505536626671352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_17
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 269
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8324d15c70eb6d990800000000000000
+      internalID: -7361487600309419464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_18
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 208
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb56d56f26cf19fd0800000000000000
+      internalID: -2336809229658266177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_19
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 159
+        width: 9
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3de90df4df2a12c0800000000000000
+      internalID: -4460199889132196550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_20
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 146
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97e317a60553d0f0800000000000000
+      internalID: -1093436797459634278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_21
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 141
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de37c37e93dd2ec90800000000000000
+      internalID: -7141902818293812243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_22
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 87
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b797ce9c177fc2d0800000000000000
+      internalID: -3256253040758909008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_23
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 58
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d199555de49f3ac90800000000000000
+      internalID: -7159604865607034595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_24
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 0
+        width: 111
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913003bd1b92b7680800000000000000
+      internalID: -8756359206628490471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lanternicon_25
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 15
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2372d805ab2288850800000000000000
+      internalID: 6379387055780996914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lanternicon_0: 4001241837686342987
+      lanternicon_1: -5640038069731199786
+      lanternicon_10: 4235902659822550151
+      lanternicon_11: -5629485704892208204
+      lanternicon_12: -730028820633381
+      lanternicon_13: 4042144936262769258
+      lanternicon_14: -6984174528736834389
+      lanternicon_15: -5434737194807513475
+      lanternicon_16: 1482505536626671352
+      lanternicon_17: -7361487600309419464
+      lanternicon_18: -2336809229658266177
+      lanternicon_19: -4460199889132196550
+      lanternicon_2: 3925936023720350883
+      lanternicon_20: -1093436797459634278
+      lanternicon_21: -7141902818293812243
+      lanternicon_22: -3256253040758909008
+      lanternicon_23: -7159604865607034595
+      lanternicon_24: -8756359206628490471
+      lanternicon_25: 6379387055780996914
+      lanternicon_3: -3573874625218513855
+      lanternicon_4: -8398205735534988062
+      lanternicon_5: 1178822481614378073
+      lanternicon_6: 2719204214149643719
+      lanternicon_7: -3729966951237155925
+      lanternicon_8: 954923659142186086
+      lanternicon_9: 2794385360884362073
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
