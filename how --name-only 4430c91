@@ -1,0 +1,49 @@
+Assets/Art/Sprites/Environment/PixelCrawler/Trees/Materials/Size_02.mat
+Assets/Art/Sprites/Environment/PixelCrawler/Vegetation.png.meta
+Assets/Audio/Ambience.meta
+Assets/Audio/Ambience/36301272-night-forest-soundscape-158701.mp3
+Assets/Audio/Ambience/36301272-night-forest-soundscape-158701.mp3.meta
+Assets/Audio/SFX.meta
+Assets/Audio/SFX/GameOverSound.mp3
+Assets/Audio/SFX/GameOverSound.mp3.meta
+Assets/Audio/SFX/PlayerHit.mp3
+Assets/Audio/SFX/PlayerHit.mp3.meta
+Assets/Audio/SFX/PropCollector.mp3
+Assets/Audio/SFX/PropCollector.mp3.meta
+Assets/LastLightAudioMixer.mixer
+Assets/LastLightAudioMixer.mixer.meta
+Assets/MainMenuArt.meta
+Assets/MainMenuArt/Moonlit Forest Clearing with Lantern.png
+Assets/MainMenuArt/Moonlit Forest Clearing with Lantern.png.meta
+Assets/MainMenuArt/lanternicon.png
+Assets/MainMenuArt/lanternicon.png.meta
+Assets/Music.meta
+Assets/Music/lilliben-dark-ambient-background-mystery-365195.mp3
+Assets/Music/lilliben-dark-ambient-background-mystery-365195.mp3.meta
+Assets/Scenes/MainLevel.unity
+Assets/Scenes/MainMenu.unity
+Assets/Scenes/MainMenu.unity.meta
+Assets/Scenes/Sandbox_BriannaShaw.unity
+Assets/Scenes/Scripts.meta
+Assets/Scenes/Scripts/ShrinePuzzles/OrbCollectionManager.cs
+Assets/Scripts/AudioSettingsController.cs
+Assets/Scripts/AudioSettingsController.cs.meta
+Assets/Scripts/GameOverScreenController.cs
+Assets/Scripts/MainMenuController.cs
+Assets/Scripts/MainMenuController.cs.meta
+Assets/Scripts/OrbCollectionManager.prefab
+Assets/Scripts/OrbCollectionManager.prefab.meta
+Assets/Scripts/PlayerHealthUI.cs
+Assets/Scripts/PlayerHealthUI.cs.meta
+Assets/Scripts/PlayerMovement.cs
+Assets/Settings/Build Profiles.meta
+Assets/Settings/Build Profiles/Windows.asset
+Assets/Settings/Build Profiles/Windows.asset.meta
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset
+Assets/UI/Hearts.meta
+Assets/UI/Hearts/LastLight_Heart_Sprite.png
+Assets/UI/Hearts/LastLight_Heart_Sprite.png.meta
+Assets/UI/Hearts/Retro Pixel-Art Heart.png
+Assets/UI/Hearts/Retro Pixel-Art Heart.png.meta
+ProjectSettings/EditorBuildSettings.asset
+backup/Sandbox_Amber.unity

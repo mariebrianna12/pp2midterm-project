@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class PlayerMovement : MonoBehaviour
@@ -6,69 +7,56 @@ public class PlayerMovement : MonoBehaviour
     public float speed = 5f;
 
     private Rigidbody2D rb;
-
     private Vector2 movement;
 
-    // Tracker whether the player is currently insaide a safezone
+    // Tracks whether the player is currently inside a safe zone
     public bool isSafe = false;
 
-    //New Health system add on 
-    // Maxium amount of health the player can have
+    // Maximum amount of health the player can have
     public int maxHealth = 3;
 
-    // Current health of player
+    // Current health of the player
     private int currentHealth;
 
-    
+    // Allows other scripts to read the player's current health
+    public int CurrentHealth => currentHealth;
 
-void Start()
+    // Player hit sound
+    [SerializeField] private AudioSource hitAudioSource;
+    [SerializeField] private AudioClip playerHitSound;
+
+    private void Start()
     {
-        // Get the Rigidbody2D attached to the player
         rb = GetComponent<Rigidbody2D>();
-
-        // New Health Add on
         currentHealth = maxHealth;
-
     }
 
-
-
-
-    // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        // Read Player input
-        // A/D or Left/Right Arrow = Horizontal movement
         movement.x = Input.GetAxisRaw("Horizontal");
-
-        // W/S or Up/Down Arrow = Vertical movement
         movement.y = Input.GetAxisRaw("Vertical");
-
-
-        // Normalize prevents diagonal movement from being faster
         movement = movement.normalized;
     }
 
-
-    void FixedUpdate()
+    private void FixedUpdate()
     {
-        // Move the player using physics
         rb.MovePosition(rb.position + movement * speed * Time.fixedDeltaTime);
     }
 
-    // New Health system method
     public void ChangeHealth(int amount)
     {
-        // Add or subtract health
-        currentHealth = Mathf.Clamp(
-            currentHealth + amount,
-            0,
-            maxHealth
-        );
+        int previousHealth = currentHealth;
 
-        // Print health to the Console/ temp for testing 
+        currentHealth = Mathf.Clamp(currentHealth + amount, 0, maxHealth);
+
+        // Play sound only when the player actually loses health
+        if (currentHealth < previousHealth &&
+            hitAudioSource != null &&
+            playerHitSound != null)
+        {
+            hitAudioSource.PlayOneShot(playerHitSound);
+        }
+
         Debug.Log("Health: " + currentHealth + "/" + maxHealth);
     }
 }
-
-
