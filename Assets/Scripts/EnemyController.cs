@@ -10,11 +10,18 @@ public class EnemyController : MonoBehaviour
     // Distance the Shadow Creature notices the player
     public float detectionRange = 5f;
 
+    // Patrol points set in the Unity Inspector 
+    public Transform patrolPointA;
+    public Transform patrolPointB;
+
     // Reference to the player's transform
     private Transform player;
 
+    // Track which patrol point the enemy is moving toward
+    private Transform currentPatrolTarget;
+
     // Private variables
-    Rigidbody2D rigidbody2d;
+    private Rigidbody2D rigidbody2d;
     
 
 
@@ -32,6 +39,9 @@ public class EnemyController : MonoBehaviour
         {
             player = playerObject.transform;
         }
+
+        // Begin Patrolling toward Point A
+        currentPatrolTarget = patrolPointA;
     }
 
 
@@ -54,6 +64,7 @@ public class EnemyController : MonoBehaviour
         
         if (playerScript != null && playerScript.isSafe)
         {
+            Patrol();
             return;
         }
 
@@ -64,15 +75,62 @@ public class EnemyController : MonoBehaviour
         // Only chase when player is inside detection range
         if (distance < detectionRange)
         {
-            // Create a direction vector toward the player
-            Vector2 direction =
-                ((Vector2)player.position - rigidbody2d.position).normalized;
+            ChasePlayer();
+        }
+        else
+        {
+            // Otherwise continue patrolling
+            Patrol();
+        }
+    }
 
-            // Move the Shadow Creature toward the player
-            rigidbody2d.MovePosition(
-                rigidbody2d.position +
-                direction * speed * Time.fixedDeltaTime
-            );
+    void ChasePlayer()
+    {
+        // Determine direction toward the player
+        Vector2 direction =
+            ((Vector2)player.position - rigidbody2d.position)
+            .normalized;
+
+        // Move toward the player
+        rigidbody2d.MovePosition(
+            rigidbody2d.position +
+            direction * speed * Time.fixedDeltaTime
+        );
+    }
+
+    void Patrol()
+    {
+        // Ensure a patrol target exists
+        if (currentPatrolTarget == null)
+        {
+            return;
+        }
+
+        // Calculate direction to patrol point
+        Vector2 direction =
+            ((Vector2)currentPatrolTarget.position -
+             rigidbody2d.position).normalized;
+
+        // Move toward current patrol point
+        rigidbody2d.MovePosition(
+            rigidbody2d.position +
+            direction * speed * Time.fixedDeltaTime
+        );
+
+        // If close enough to the patrol point,
+        // switch to the other point
+        if (Vector2.Distance(
+            transform.position,
+            currentPatrolTarget.position) < 0.2f)
+        {
+            if (currentPatrolTarget == patrolPointA)
+            {
+                currentPatrolTarget = patrolPointB;
+            }
+            else
+            {
+                currentPatrolTarget = patrolPointA;
+            }
         }
     }
 
