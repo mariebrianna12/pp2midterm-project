@@ -1781,6 +1781,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1382230175}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &99615323
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 99615324}
+  m_Layer: 0
+  m_Name: PlayerSpawn
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &99615324
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 99615323}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -12.9, y: -4.3, z: 0}
+  m_LocalScale: {x: 50.259995, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &109682335
 GameObject:
   m_ObjectHideFlags: 0
@@ -8784,6 +8815,7 @@ MonoBehaviour:
   maxHealth: 3
   hitAudioSource: {fileID: 0}
   playerHitSound: {fileID: 0}
+  playerSpawn: {fileID: 99615324}
 --- !u!114 &513057970
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -78659,6 +78691,7 @@ SceneRoots:
   - {fileID: 2033009457}
   - {fileID: 2110403243}
   - {fileID: 1193695897}
+  - {fileID: 99615324}
   - {fileID: 513057967}
   - {fileID: 2129578092}
   - {fileID: 279190473}
