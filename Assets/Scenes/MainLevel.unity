@@ -3654,8 +3654,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   speed: 2
   detectionRange: 8
-  patrolPointA: {fileID: 517996222}
-  patrolPointB: {fileID: 1556275498}
 --- !u!50 &279190470
 Rigidbody2D:
   serializedVersion: 5
@@ -4410,8 +4408,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   speed: 2
   detectionRange: 8
-  patrolPointA: {fileID: 768847671}
-  patrolPointB: {fileID: 927909888}
 --- !u!50 &307354313
 Rigidbody2D:
   serializedVersion: 5
@@ -8915,7 +8911,6 @@ MonoBehaviour:
   maxHealth: 3
   hitAudioSource: {fileID: 0}
   playerHitSound: {fileID: 0}
-  playerSpawn: {fileID: 99615324}
 --- !u!114 &513057970
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69866,6 +69861,7 @@ GameObject:
   - component: {fileID: 1636715105}
   - component: {fileID: 1636715104}
   - component: {fileID: 1636715107}
+  - component: {fileID: 1636715108}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -69941,7 +69937,7 @@ Transform:
   m_GameObject: {fileID: 1636715103}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalPosition: {x: -12.5, y: -4.3, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -69991,6 +69987,20 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &1636715108
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1636715103}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea40f90e41d15434bb36f75ec723487c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraFollow
+  target: {fileID: 513057967}
+  smoothSpeed: 5
 --- !u!1 &1641178852
 GameObject:
   m_ObjectHideFlags: 0
@@ -74575,7 +74585,7 @@ Transform:
   m_GameObject: {fileID: 1908654576}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalPosition: {x: -12.5, y: -4.6, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -78290,8 +78300,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   speed: 2
   detectionRange: 8
-  patrolPointA: {fileID: 2004016428}
-  patrolPointB: {fileID: 916716983}
 --- !u!50 &2129578089
 Rigidbody2D:
   serializedVersion: 5
@@ -78837,6 +78845,7 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1636715106}
+  - {fileID: 1908654579}
   - {fileID: 1985214924}
   - {fileID: 1994123813}
   - {fileID: 522233188}
@@ -78864,7 +78873,6 @@ SceneRoots:
   - {fileID: 2109443992}
   - {fileID: 642988201}
   - {fileID: 790526327}
-  - {fileID: 1908654579}
   - {fileID: 1075939789}
   - {fileID: 452294996}
   - {fileID: 380422244}
