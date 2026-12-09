@@ -25,9 +25,6 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private AudioSource hitAudioSource;
     [SerializeField] private AudioClip playerHitSound;
 
-    // Respawn point assigned in unity
-    public Transform playerSpawn;
-
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -46,17 +43,6 @@ public class PlayerMovement : MonoBehaviour
         rb.MovePosition(rb.position + movement * speed * Time.fixedDeltaTime);
     }
 
-    // Sends player back to the respawn point
-    private void RespawnPlayer()
-    {
-        if (playerSpawn != null)
-        {
-            transform.position = playerSpawn.position;
-
-            // Stop any movement after respawning
-            rb.linearVelocity = Vector2.zero;
-        }
-    }
     public void ChangeHealth(int amount)
     {
         int previousHealth = currentHealth;
@@ -69,27 +55,6 @@ public class PlayerMovement : MonoBehaviour
             playerHitSound != null)
         {
             hitAudioSource.PlayOneShot(playerHitSound);
-        }
-
-        // Respawn player if they were damaged
-        // and still have lives remaining
-        if (amount < 0 && currentHealth > 0)
-        {
-            RespawnPlayer();
-        }
-
-        //  Game Over condition
-        if (currentHealth <= 0)
-        {
-            Debug.Log("Game Over");
-
-            // TODO:
-            // Show Game Over Panel here once connected
-            // Example:
-            // gameOverPanel.SetActive(true);
-
-            // Disable movement if desired
-            // enabled = false;
         }
 
         Debug.Log("Health: " + currentHealth + "/" + maxHealth);
