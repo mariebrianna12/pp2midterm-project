@@ -1,0 +1,17 @@
+dbff72f Add Camera Bounds System
+287c0c5 Complete Lantern Lighting and Charge System
+e4306cc Create Game Over Screen UI and restart functionality
+5d2138b Create Victory Screen UI and restart functionality
+c9218bc Implement Camera Follow System
+e56c800 Improve Lantern Light Beam and Falloff
+fe4f16e Add Lantern Light Direction controls
+b1ac845 Set up lantern lighting in Sandbox_RD
+a40f827 Update Sandbox_RD.unity
+76f3854 Complete Lantern Charge Indicator visual implementation
+85c2d2a Update lantern charge indicator and sandbox
+8a3ffc1 Create lantern charge indicator UI
+c876630 Add integration testing plan
+7aba58a Set up integration sandbox and testing script
+51ecb49 Initial Unity Project Setup
+42a9737 Create .gitattributes
+ab55c0c Create .gitignore
