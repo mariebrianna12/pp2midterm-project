@@ -25,6 +25,16 @@ public class LanternChargeUI : MonoBehaviour
     [Header("Drain Settings")]
     [SerializeField] private float drainRate = 1f;
 
+
+    // Refuel Setting
+    [Header("Refuel Setting")]
+
+    // Amount of charge restored each second in Safe Zone
+    [SerializeField] private float refuelRate = 20f;
+
+    // Tracks whether the player is currently refueling
+    private bool isRefueling = false;
+
     private float currentCharge = 100f;
 
     public float CurrentCharge => currentCharge;
@@ -53,8 +63,23 @@ public class LanternChargeUI : MonoBehaviour
 
     private void Update()
     {
+
+        //New if the player is inside safe zone restore lantern charge
+        if (isRefueling)
+        {
+            //increase charge based on elaped time
+            currentCharge += refuelRate * Time.deltaTime;
+
+            // Prevent charge from exceeding the max
+            currentCharge = Mathf.Clamp(currentCharge, 0f, maxCharge);
+
+            // Update the charge bar to show refueling
+            UpdateChargeUI();
+        }
+
+
         // Drain charge while the lantern is on.
-        if (lanternController.IsLanternOn && currentCharge > 0f)
+        else if (lanternController.IsLanternOn && currentCharge > 0f)
         {
             currentCharge -= drainRate * Time.deltaTime;
             currentCharge = Mathf.Clamp(currentCharge, 0f, maxCharge);
@@ -82,6 +107,14 @@ public class LanternChargeUI : MonoBehaviour
         {
             lanternController.TurnOffLantern();
         }
+    }
+
+    // Called when the player enters or exits a Safe Zone
+    public void SetRefueling(bool refueling)
+    {
+        // True = player is inside a Safe Zone
+        // False = player has left the Safe Zone
+        isRefueling = refueling;
     }
 
     private void UpdateChargeUI()
