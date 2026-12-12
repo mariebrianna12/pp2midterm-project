@@ -6,7 +6,7 @@ public class OrbCollectionManager : MonoBehaviour
 {
     public static OrbCollectionManager Instance { get; private set; }
 
-    public const int MaxOrbs = 5;
+    public const int MaxOrbs = 2;
 
     [SerializeField] private TMP_Text orbCounterText;
     [SerializeField] private AudioSource orbCollectAudioSource;
