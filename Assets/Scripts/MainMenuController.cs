@@ -11,25 +11,26 @@ public class MainMenuController : MonoBehaviour
     [Header("Menu References")]
     [SerializeField] private GameObject optionsPanel;
     [SerializeField] private GameObject mainMenuElements;
+    [SerializeField] private GameObject instructionsPanel;
 
-    // Start the game
     public void StartGame()
     {
         Time.timeScale = 1f;
         SceneManager.LoadScene("MainLevel");
     }
 
-    // Open the Options menu
     public void OpenOptions()
     {
         if (mainMenuElements != null)
             mainMenuElements.SetActive(false);
 
+        if (instructionsPanel != null)
+            instructionsPanel.SetActive(false);
+
         if (optionsPanel != null)
             optionsPanel.SetActive(true);
     }
 
-    // Return from Options to the Main Menu
     public void CloseOptions()
     {
         if (optionsPanel != null)
@@ -39,7 +40,27 @@ public class MainMenuController : MonoBehaviour
             mainMenuElements.SetActive(true);
     }
 
-    // Quit the game
+    public void OpenInstructions()
+    {
+        if (mainMenuElements != null)
+            mainMenuElements.SetActive(false);
+
+        if (optionsPanel != null)
+            optionsPanel.SetActive(false);
+
+        if (instructionsPanel != null)
+            instructionsPanel.SetActive(true);
+    }
+
+    public void CloseInstructions()
+    {
+        if (instructionsPanel != null)
+            instructionsPanel.SetActive(false);
+
+        if (mainMenuElements != null)
+            mainMenuElements.SetActive(true);
+    }
+
     public void QuitGame()
     {
         Debug.Log("Quit Game");
