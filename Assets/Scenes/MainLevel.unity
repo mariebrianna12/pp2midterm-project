@@ -59330,8 +59330,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealthUI
   player: {fileID: 513057969}
   hearts:
-  - {fileID: 1599676433}
-  - {fileID: 1298898170}
+  - {fileID: 0}
+  - {fileID: 0}
   - {fileID: 0}
   gameOverController: {fileID: 1075939791}
 --- !u!82 &1075939793
@@ -64455,11 +64455,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1382230175}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1298898170 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4437775338974292944, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
-  m_PrefabInstance: {fileID: 2864425385232701852}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1318205827
 GameObject:
   m_ObjectHideFlags: 0
@@ -70584,11 +70579,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 835019357}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1599676433 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1623889827083921962, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
-  m_PrefabInstance: {fileID: 2864425385232701852}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1600604904
 GameObject:
   m_ObjectHideFlags: 0
@@ -81293,6 +81283,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1075939789}
     m_Modifications:
+    - target: {fileID: 1623889827083921962, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3642949685567896774, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
       propertyPath: m_Name
       value: HealthUI
@@ -81377,8 +81371,19 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3802086603659091730, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4437775338974292944, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 1623889827083921962, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
+    - {fileID: 3802086603659091730, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
+    - {fileID: 4437775338974292944, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
