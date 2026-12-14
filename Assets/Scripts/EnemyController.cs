@@ -1,3 +1,4 @@
+using UnityEditor.Build;
 using UnityEngine;
 
 public class EnemyController : MonoBehaviour
@@ -9,6 +10,20 @@ public class EnemyController : MonoBehaviour
 
     // Distance the Shadow Creature notices the player
     public float detectionRange = 5f;
+
+    // References to the two patrol points in Unity
+    public Transform patrolPointA;
+    public Transform patrolPointB;
+
+    // How close the enemy must get before switching points
+    public float patrolStopDistance = 0.1f;
+
+    // Stores the patrol point positions
+    private Vector2 patrolPositionA;
+    private Vector2 patrolPositionB;
+
+    // Tracks which patrol point the enemy is moving toward
+    private bool movingToPointB = true;
 
     // Reference to the player's transform
     private Transform player;
@@ -30,7 +45,15 @@ public class EnemyController : MonoBehaviour
         if 
             (playerObject != null )
         {
-            player = playerObject.transform;
+            player = playerObject.transform; 
+        }
+
+
+        // Save the starting world positions of both patrol points
+        if (patrolPointA != null && patrolPointB != null)
+        {
+            patrolPositionA = patrolPointA.position;
+            patrolPositionB = patrolPointB.position;
         }
     }
 
@@ -74,7 +97,47 @@ public class EnemyController : MonoBehaviour
                 direction * speed * Time.fixedDeltaTime
             );
         }
+        else
+        {
+            // Patrol when the player is outside detection range
+            // or inside a Safe Zone
+            Patrol();
+        }
     }
+
+    private void Patrol()
+    {
+        // Stop if patrol points have not been assigned
+        if (patrolPointA == null || patrolPointB == null)
+        {
+            return;
+        }
+
+        // Choose the current patrol destination
+        Vector2 targetPosition =
+            movingToPointB ? patrolPositionB : patrolPositionA;
+
+        // Calculate the direction toward the patrol point
+        Vector2 direction =
+            (targetPosition - rigidbody2d.position).normalized;
+
+        // Move toward the patrol destination
+        rigidbody2d.MovePosition(
+            rigidbody2d.position +
+            direction * speed * Time.fixedDeltaTime
+        );
+
+        // Check whether the enemy reached the patrol point
+        float distanceToPoint =
+            Vector2.Distance(rigidbody2d.position, targetPosition);
+
+        if (distanceToPoint <= patrolStopDistance)
+        {
+            // Switch to the opposite patrol point
+            movingToPointB = !movingToPointB;
+        }
+    }
+
 
     void OnTriggerEnter2D(Collider2D other)
     {

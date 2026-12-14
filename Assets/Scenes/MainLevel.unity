@@ -4230,8 +4230,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5ca11b9bae4175b4682a5969eb76f318, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  speed: 2
-  detectionRange: 8
+  speed: 1
+  detectionRange: 5
+  patrolPointA: {fileID: 517996222}
+  patrolPointB: {fileID: 1556275498}
+  patrolStopDistance: 0.1
 --- !u!50 &279190470
 Rigidbody2D:
   serializedVersion: 5
@@ -4984,8 +4987,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5ca11b9bae4175b4682a5969eb76f318, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  speed: 2
-  detectionRange: 8
+  speed: 1
+  detectionRange: 5
+  patrolPointA: {fileID: 768847671}
+  patrolPointB: {fileID: 927909888}
+  patrolStopDistance: 0.1
 --- !u!50 &307354313
 Rigidbody2D:
   serializedVersion: 5
@@ -80611,7 +80617,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   speed: 1
-  detectionRange: 1
+  detectionRange: 5
+  patrolPointA: {fileID: 2004016428}
+  patrolPointB: {fileID: 916716983}
+  patrolStopDistance: 0.1
 --- !u!50 &2129578089
 Rigidbody2D:
   serializedVersion: 5
