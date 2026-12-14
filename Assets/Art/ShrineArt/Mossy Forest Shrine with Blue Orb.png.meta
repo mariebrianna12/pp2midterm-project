@@ -1,0 +1,2979 @@
+fileFormatVersion: 2
+guid: 691820da560c1ef4297207a958b8826e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6754758926534656575
+    second: Mossy Forest Shrine with Blue Orb_0
+  - first:
+      213: -7552443906760663627
+    second: Mossy Forest Shrine with Blue Orb_1
+  - first:
+      213: -4590009998680700621
+    second: Mossy Forest Shrine with Blue Orb_2
+  - first:
+      213: -5135554672071554300
+    second: Mossy Forest Shrine with Blue Orb_3
+  - first:
+      213: -6035741158676062361
+    second: Mossy Forest Shrine with Blue Orb_4
+  - first:
+      213: 3865155320862575645
+    second: Mossy Forest Shrine with Blue Orb_5
+  - first:
+      213: 6169913674259654266
+    second: Mossy Forest Shrine with Blue Orb_6
+  - first:
+      213: 7740419368777007837
+    second: Mossy Forest Shrine with Blue Orb_7
+  - first:
+      213: 6889393441716319238
+    second: Mossy Forest Shrine with Blue Orb_8
+  - first:
+      213: 5834928778965511731
+    second: Mossy Forest Shrine with Blue Orb_9
+  - first:
+      213: -7440777193073591713
+    second: Mossy Forest Shrine with Blue Orb_10
+  - first:
+      213: 2578978182629276213
+    second: Mossy Forest Shrine with Blue Orb_11
+  - first:
+      213: -6792527126367401040
+    second: Mossy Forest Shrine with Blue Orb_12
+  - first:
+      213: 502927463350591505
+    second: Mossy Forest Shrine with Blue Orb_13
+  - first:
+      213: -7005158145648277373
+    second: Mossy Forest Shrine with Blue Orb_14
+  - first:
+      213: 5099446910152599432
+    second: Mossy Forest Shrine with Blue Orb_15
+  - first:
+      213: -215088263583993336
+    second: Mossy Forest Shrine with Blue Orb_16
+  - first:
+      213: 5524601155745056878
+    second: Mossy Forest Shrine with Blue Orb_17
+  - first:
+      213: -4720990787173062472
+    second: Mossy Forest Shrine with Blue Orb_18
+  - first:
+      213: -1982132394603090961
+    second: Mossy Forest Shrine with Blue Orb_19
+  - first:
+      213: 4413740610790531081
+    second: Mossy Forest Shrine with Blue Orb_20
+  - first:
+      213: 2024525739019011289
+    second: Mossy Forest Shrine with Blue Orb_21
+  - first:
+      213: 8373582834831917761
+    second: Mossy Forest Shrine with Blue Orb_22
+  - first:
+      213: -4888757261781863944
+    second: Mossy Forest Shrine with Blue Orb_23
+  - first:
+      213: -1599877204187261162
+    second: Mossy Forest Shrine with Blue Orb_24
+  - first:
+      213: -1567396701981365224
+    second: Mossy Forest Shrine with Blue Orb_25
+  - first:
+      213: -7950724073308335949
+    second: Mossy Forest Shrine with Blue Orb_26
+  - first:
+      213: 8649571356043230011
+    second: Mossy Forest Shrine with Blue Orb_27
+  - first:
+      213: 1725739085439147769
+    second: Mossy Forest Shrine with Blue Orb_28
+  - first:
+      213: -7470731102755584289
+    second: Mossy Forest Shrine with Blue Orb_29
+  - first:
+      213: -8591078698783795084
+    second: Mossy Forest Shrine with Blue Orb_30
+  - first:
+      213: 6051706188187046550
+    second: Mossy Forest Shrine with Blue Orb_31
+  - first:
+      213: -4289531021314761708
+    second: Mossy Forest Shrine with Blue Orb_32
+  - first:
+      213: 8523032952070899674
+    second: Mossy Forest Shrine with Blue Orb_33
+  - first:
+      213: 2110572677607969923
+    second: Mossy Forest Shrine with Blue Orb_34
+  - first:
+      213: -8209312540928979216
+    second: Mossy Forest Shrine with Blue Orb_35
+  - first:
+      213: -8493462099358295304
+    second: Mossy Forest Shrine with Blue Orb_36
+  - first:
+      213: 7812537744274297920
+    second: Mossy Forest Shrine with Blue Orb_37
+  - first:
+      213: -6549190462943172802
+    second: Mossy Forest Shrine with Blue Orb_38
+  - first:
+      213: 236765262451163469
+    second: Mossy Forest Shrine with Blue Orb_39
+  - first:
+      213: 3868784277894907377
+    second: Mossy Forest Shrine with Blue Orb_40
+  - first:
+      213: -8979406907147792363
+    second: Mossy Forest Shrine with Blue Orb_41
+  - first:
+      213: -2168872781448143252
+    second: Mossy Forest Shrine with Blue Orb_42
+  - first:
+      213: -858642270708335793
+    second: Mossy Forest Shrine with Blue Orb_43
+  - first:
+      213: 2369711753334165510
+    second: Mossy Forest Shrine with Blue Orb_44
+  - first:
+      213: 8432569876940883274
+    second: Mossy Forest Shrine with Blue Orb_45
+  - first:
+      213: 6876122776736945726
+    second: Mossy Forest Shrine with Blue Orb_46
+  - first:
+      213: 9160216937344800661
+    second: Mossy Forest Shrine with Blue Orb_47
+  - first:
+      213: 3898816208328214980
+    second: Mossy Forest Shrine with Blue Orb_48
+  - first:
+      213: -3032134489038560468
+    second: Mossy Forest Shrine with Blue Orb_49
+  - first:
+      213: 5073910072059247832
+    second: Mossy Forest Shrine with Blue Orb_50
+  - first:
+      213: -1773481713253597781
+    second: Mossy Forest Shrine with Blue Orb_51
+  - first:
+      213: 3973302166691559722
+    second: Mossy Forest Shrine with Blue Orb_52
+  - first:
+      213: 6443643373851709263
+    second: Mossy Forest Shrine with Blue Orb_53
+  - first:
+      213: 4701749971350981242
+    second: Mossy Forest Shrine with Blue Orb_54
+  - first:
+      213: 8604775304150083129
+    second: Mossy Forest Shrine with Blue Orb_55
+  - first:
+      213: 5756261448205847444
+    second: Mossy Forest Shrine with Blue Orb_56
+  - first:
+      213: 6570993797264613818
+    second: Mossy Forest Shrine with Blue Orb_57
+  - first:
+      213: 6712467429334408892
+    second: Mossy Forest Shrine with Blue Orb_58
+  - first:
+      213: 4344592884820741220
+    second: Mossy Forest Shrine with Blue Orb_59
+  - first:
+      213: 1576003267538243996
+    second: Mossy Forest Shrine with Blue Orb_60
+  - first:
+      213: 5701192501127511287
+    second: Mossy Forest Shrine with Blue Orb_61
+  - first:
+      213: 1894944994093174963
+    second: Mossy Forest Shrine with Blue Orb_62
+  - first:
+      213: 7738421590226207771
+    second: Mossy Forest Shrine with Blue Orb_63
+  - first:
+      213: -2805033283507108071
+    second: Mossy Forest Shrine with Blue Orb_64
+  - first:
+      213: -8692029023828392980
+    second: Mossy Forest Shrine with Blue Orb_65
+  - first:
+      213: 7598711898514555456
+    second: Mossy Forest Shrine with Blue Orb_66
+  - first:
+      213: 1900639892396889925
+    second: Mossy Forest Shrine with Blue Orb_67
+  - first:
+      213: 7131841574586413880
+    second: Mossy Forest Shrine with Blue Orb_68
+  - first:
+      213: 2190174657240336229
+    second: Mossy Forest Shrine with Blue Orb_69
+  - first:
+      213: -1055452570905986149
+    second: Mossy Forest Shrine with Blue Orb_70
+  - first:
+      213: 5727461944586583888
+    second: Mossy Forest Shrine with Blue Orb_71
+  - first:
+      213: 4840345481107894898
+    second: Mossy Forest Shrine with Blue Orb_72
+  - first:
+      213: 8028937604021863288
+    second: Mossy Forest Shrine with Blue Orb_73
+  - first:
+      213: 5537200720864870239
+    second: Mossy Forest Shrine with Blue Orb_74
+  - first:
+      213: -2754685457123525390
+    second: Mossy Forest Shrine with Blue Orb_75
+  - first:
+      213: 707405126095861543
+    second: Mossy Forest Shrine with Blue Orb_76
+  - first:
+      213: 911507662007783427
+    second: Mossy Forest Shrine with Blue Orb_77
+  - first:
+      213: -4304801445334751996
+    second: Mossy Forest Shrine with Blue Orb_78
+  - first:
+      213: 1528033507570091667
+    second: Mossy Forest Shrine with Blue Orb_79
+  - first:
+      213: -7122604627400943413
+    second: Mossy Forest Shrine with Blue Orb_80
+  - first:
+      213: -8483038395183133586
+    second: Mossy Forest Shrine with Blue Orb_81
+  - first:
+      213: 16279821279327047
+    second: Mossy Forest Shrine with Blue Orb_82
+  - first:
+      213: 3411329570792234453
+    second: Mossy Forest Shrine with Blue Orb_83
+  - first:
+      213: 612843715056872556
+    second: Mossy Forest Shrine with Blue Orb_84
+  - first:
+      213: -5569165768851491923
+    second: Mossy Forest Shrine with Blue Orb_85
+  - first:
+      213: -8176498475925552147
+    second: Mossy Forest Shrine with Blue Orb_86
+  - first:
+      213: 8687778453747028730
+    second: Mossy Forest Shrine with Blue Orb_87
+  - first:
+      213: 6585924524013408817
+    second: Mossy Forest Shrine with Blue Orb_88
+  - first:
+      213: -4509331953295269617
+    second: Mossy Forest Shrine with Blue Orb_89
+  - first:
+      213: -7912220561811527675
+    second: Mossy Forest Shrine with Blue Orb_90
+  - first:
+      213: 3629089846877215629
+    second: Mossy Forest Shrine with Blue Orb_91
+  - first:
+      213: 8353107080438003515
+    second: Mossy Forest Shrine with Blue Orb_92
+  - first:
+      213: -8561397173339024179
+    second: Mossy Forest Shrine with Blue Orb_93
+  - first:
+      213: -9170803993198518581
+    second: Mossy Forest Shrine with Blue Orb_94
+  - first:
+      213: -87661339812329190
+    second: Mossy Forest Shrine with Blue Orb_95
+  - first:
+      213: -8963195886799845472
+    second: Mossy Forest Shrine with Blue Orb_96
+  - first:
+      213: 4538029709875377537
+    second: Mossy Forest Shrine with Blue Orb_97
+  - first:
+      213: 6055497447925470311
+    second: Mossy Forest Shrine with Blue Orb_98
+  - first:
+      213: -4798270176053491948
+    second: Mossy Forest Shrine with Blue Orb_99
+  - first:
+      213: 6973938025012249402
+    second: Mossy Forest Shrine with Blue Orb_100
+  - first:
+      213: -8846232934624561156
+    second: Mossy Forest Shrine with Blue Orb_101
+  - first:
+      213: 2869699757198772023
+    second: Mossy Forest Shrine with Blue Orb_102
+  - first:
+      213: -3798760679530924959
+    second: Mossy Forest Shrine with Blue Orb_103
+  - first:
+      213: -2237483684234857586
+    second: Mossy Forest Shrine with Blue Orb_104
+  - first:
+      213: 8278052307305485978
+    second: Mossy Forest Shrine with Blue Orb_105
+  - first:
+      213: 32617290646447218
+    second: Mossy Forest Shrine with Blue Orb_106
+  - first:
+      213: -7144448975333353533
+    second: Mossy Forest Shrine with Blue Orb_107
+  - first:
+      213: -4056972387970591473
+    second: Mossy Forest Shrine with Blue Orb_108
+  - first:
+      213: 2744266196521001617
+    second: Mossy Forest Shrine with Blue Orb_109
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 493
+        width: 263
+        height: 571
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cdb0886b864242a0800000000000000
+      internalID: -6754758926534656575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_1
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 0
+        width: 856
+        height: 921
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd97770844503790800000000000000
+      internalID: -7552443906760663627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 882
+        width: 147
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3394521a9320d40c0800000000000000
+      internalID: -4590009998680700621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_3
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 933
+        width: 161
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40bc39e2c38dab8b0800000000000000
+      internalID: -5135554672071554300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_4
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1061
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f98e8156dbc3ca0800000000000000
+      internalID: -6035741158676062361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_5
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 1055
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c89bd294ac3a530800000000000000
+      internalID: 3865155320862575645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_6
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 945
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7662111ccfef9550800000000000000
+      internalID: 6169913674259654266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_7
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 971
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2c188c76e7b6b60800000000000000
+      internalID: 7740419368777007837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_8
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 920
+        width: 244
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604386b65da0c9f50800000000000000
+      internalID: 6889393441716319238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_9
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1050
+        width: 42
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e61f74fc4d9f050800000000000000
+      internalID: 5834928778965511731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_10
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 939
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a350ad09c0db890800000000000000
+      internalID: -7440777193073591713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_11
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 931
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ab91b3efe5ac320800000000000000
+      internalID: 2578978182629276213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_12
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 923
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb8aa121981cb1a0800000000000000
+      internalID: -6792527126367401040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_13
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 0
+        width: 397
+        height: 1037
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110ecc00dd1caf600800000000000000
+      internalID: 502927463350591505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_14
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 881
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388433d08cda8ce90800000000000000
+      internalID: -7005158145648277373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_15
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 880
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887eb9e52ffd4c640800000000000000
+      internalID: 5099446910152599432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_16
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 811
+        width: 62
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80278b52d5ad30df0800000000000000
+      internalID: -215088263583993336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_17
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 751
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6885e50b735bac40800000000000000
+      internalID: 5524601155745056878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_18
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 785
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b868a654ebab7eb0800000000000000
+      internalID: -4720990787173062472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_19
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 708
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb63e1c61d0e74e0800000000000000
+      internalID: -1982132394603090961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_20
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 763
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900a2e453b1c04d30800000000000000
+      internalID: 4413740610790531081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_21
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 752
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d40dd8ee6f881c10800000000000000
+      internalID: 2024525739019011289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_22
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 635
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2077f1931f43470800000000000000
+      internalID: 8373582834831917761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_23
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 680
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f171621c25a72cb0800000000000000
+      internalID: -4888757261781863944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_24
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 682
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6175c28c8281cc9e0800000000000000
+      internalID: -1599877204187261162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_25
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 688
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c2844010d7f3ae0800000000000000
+      internalID: -1567396701981365224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_26
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 649
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b05f4f749a59a190800000000000000
+      internalID: -7950724073308335949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_27
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 630
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bb9582253790870800000000000000
+      internalID: 8649571356043230011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_28
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 643
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe9b9a0e8e03f710800000000000000
+      internalID: 1725739085439147769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_29
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 625
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd68ac7c4a1a25890800000000000000
+      internalID: -7470731102755584289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_30
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 567
+        width: 26
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4781191e07b56c880800000000000000
+      internalID: -8591078698783795084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_31
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 628
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6921ceff6bafbf350800000000000000
+      internalID: 6051706188187046550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_32
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 542
+        width: 57
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41cd38553468874c0800000000000000
+      internalID: -4289531021314761708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_33
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 607
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7822d1055e74670800000000000000
+      internalID: 8523032952070899674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_34
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 606
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384d7710ba24a4d10800000000000000
+      internalID: 2110572677607969923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_35
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 558
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fec4c32db9a21e80800000000000000
+      internalID: -8209312540928979216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_36
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 564
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa518e8839212a80800000000000000
+      internalID: -8493462099358295304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_37
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 534
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0441dc19fa5bb6c60800000000000000
+      internalID: 7812537744274297920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_38
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 540
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3765e919f99c15a0800000000000000
+      internalID: -6549190462943172802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_39
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 516
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41cd8370c8294300800000000000000
+      internalID: 236765262451163469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_40
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 535
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5ca849dcea0b530800000000000000
+      internalID: 3868784277894907377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_41
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 534
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51054cd2efcb26380800000000000000
+      internalID: -8979406907147792363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_42
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 526
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e15ca42bd96e1e0800000000000000
+      internalID: -2168872781448143252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_43
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 526
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b7b41776d7514f0800000000000000
+      internalID: -858642270708335793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_44
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 526
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6001d8dc848e2e020800000000000000
+      internalID: 2369711753334165510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_45
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 501
+        width: 41
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4588ba10a1860570800000000000000
+      internalID: 8432569876940883274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_46
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 505
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36d063fb35ec6f50800000000000000
+      internalID: 6876122776736945726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_47
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 504
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59714f785c0af1f70800000000000000
+      internalID: 9160216937344800661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_48
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 420
+        width: 73
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c940f54fa06b1630800000000000000
+      internalID: 3898816208328214980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_49
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 500
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2365a54fb1bbe5d0800000000000000
+      internalID: -3032134489038560468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_50
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 500
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc3e5be3562a6640800000000000000
+      internalID: 5073910072059247832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_51
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 491
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad3ed137c35367e0800000000000000
+      internalID: -1773481713253597781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_52
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 475
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29b0f6e441042730800000000000000
+      internalID: 3973302166691559722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_53
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 467
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f0bb5328b6c6950800000000000000
+      internalID: 6443643373851709263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_54
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 477
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a041120b8ff3140800000000000000
+      internalID: 4701749971350981242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_55
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 461
+        width: 42
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9366bef8c8d4a6770800000000000000
+      internalID: 8604775304150083129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 106
+        height: 472
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bc5960a4952ef40800000000000000
+      internalID: 5756261448205847444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_57
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 467
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1a0434b0cd03b50800000000000000
+      internalID: 6570993797264613818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_58
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 459
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe5bd31099772d50800000000000000
+      internalID: 6712467429334408892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_59
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 454
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c0e69c5381b4c30800000000000000
+      internalID: 4344592884820741220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_60
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 435
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91d87e2f961fd510800000000000000
+      internalID: 1576003267538243996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_61
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 252
+        width: 91
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc73d1af54be1f40800000000000000
+      internalID: 5701192501127511287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_62
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 0
+        width: 65
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b014d9ae623c4a10800000000000000
+      internalID: 1894944994093174963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_63
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 279
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1485a7bf65646b60800000000000000
+      internalID: 7738421590226207771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_64
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 388
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917496127158219d0800000000000000
+      internalID: -2805033283507108071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_65
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 392
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3c259b7a5bf5780800000000000000
+      internalID: -8692029023828392980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_66
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 264
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0428e75463c047960800000000000000
+      internalID: 7598711898514555456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_67
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 358
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547d04089ed606a10800000000000000
+      internalID: 1900639892396889925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_68
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 388
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833f59f302469f260800000000000000
+      internalID: 7131841574586413880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_69
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 283
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5678fd82f30156e10800000000000000
+      internalID: 2190174657240336229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_70
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 218
+        width: 51
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b30e19a774a51f0800000000000000
+      internalID: -1055452570905986149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_71
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 236
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fb6af0b480c7f40800000000000000
+      internalID: 5727461944586583888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_72
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 272
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2727a9fd19c5c2340800000000000000
+      internalID: 4840345481107894898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_73
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 260
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873cf7336348c6f60800000000000000
+      internalID: 8028937604021863288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_74
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 345
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5fff21e7b618dc40800000000000000
+      internalID: 5537200720864870239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_75
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 331
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fcb734fb2465c9d0800000000000000
+      internalID: -2754685457123525390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_76
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 210
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727fb35d63531d900800000000000000
+      internalID: 707405126095861543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_77
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 217
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3005504a36356ac00800000000000000
+      internalID: 911507662007783427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_78
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 210
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405eb3ea4e54244c0800000000000000
+      internalID: -4304801445334751996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_79
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 191
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3960c97116aa43510800000000000000
+      internalID: 1528033507570091667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_80
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 212
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8963c14dc672d90800000000000000
+      internalID: -7122604627400943413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_81
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 208
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c0c1f4681364a80800000000000000
+      internalID: -8483038395183133586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_82
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 218
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7437c544966d93000800000000000000
+      internalID: 16279821279327047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_83
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 191
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd5bdeab2a775f20800000000000000
+      internalID: 3411329570792234453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_84
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 197
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6cabc2ac12418800800000000000000
+      internalID: 612843715056872556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_85
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 205
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3775c6d3956b2b0800000000000000
+      internalID: -5569165768851491923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_86
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 176
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de34fe305fd378e80800000000000000
+      internalID: -8176498475925552147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_87
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 185
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af252ee4970319870800000000000000
+      internalID: 8687778453747028730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_88
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 183
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1325a5bf577e56b50800000000000000
+      internalID: 6585924524013408817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_89
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 173
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01648dda72ab61c0800000000000000
+      internalID: -4509331953295269617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_90
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 180
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508aeacd155223290800000000000000
+      internalID: -7912220561811527675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_91
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 177
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bd71decfd1d5230800000000000000
+      internalID: 3629089846877215629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_92
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 137
+        width: 90
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37be4c02a23ce370800000000000000
+      internalID: 8353107080438003515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_93
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 182
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4181e81aecf2980800000000000000
+      internalID: -8561397173339024179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_94
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 144
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce1ba07b52cab080800000000000000
+      internalID: -9170803993198518581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_95
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 127
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1983f3d97098cef0800000000000000
+      internalID: -87661339812329190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_96
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 98
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a78d0b74d45c9380800000000000000
+      internalID: -8963195886799845472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_97
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 111
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1857a454af15afe30800000000000000
+      internalID: 4538029709875377537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_98
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 112
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764d1e178d2790450800000000000000
+      internalID: 6055497447925470311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_99
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 104
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4170bfb72be196db0800000000000000
+      internalID: -4798270176053491948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_100
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 104
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33c17a2fa768c060800000000000000
+      internalID: 6973938025012249402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_101
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 105
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7775be30edb3580800000000000000
+      internalID: -8846232934624561156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_102
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 98
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7378bdf89b833d720800000000000000
+      internalID: 2869699757198772023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_103
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 86
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16476d5e947184bc0800000000000000
+      internalID: -3798760679530924959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_104
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 68
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83f272a17cd2f0e0800000000000000
+      internalID: -2237483684234857586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_105
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 76
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96db09e6bc81e270800000000000000
+      internalID: 8278052307305485978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_106
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 72
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2746486c041e37000800000000000000
+      internalID: 32617290646447218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_107
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 52
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c71a558281d9dc90800000000000000
+      internalID: -7144448975333353533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_108
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 31
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05d17f9b1db2b7c0800000000000000
+      internalID: -4056972387970591473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Forest Shrine with Blue Orb_109
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 39
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1922fb4e097951620800000000000000
+      internalID: 2744266196521001617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mossy Forest Shrine with Blue Orb_0: -6754758926534656575
+      Mossy Forest Shrine with Blue Orb_1: -7552443906760663627
+      Mossy Forest Shrine with Blue Orb_10: -7440777193073591713
+      Mossy Forest Shrine with Blue Orb_100: 6973938025012249402
+      Mossy Forest Shrine with Blue Orb_101: -8846232934624561156
+      Mossy Forest Shrine with Blue Orb_102: 2869699757198772023
+      Mossy Forest Shrine with Blue Orb_103: -3798760679530924959
+      Mossy Forest Shrine with Blue Orb_104: -2237483684234857586
+      Mossy Forest Shrine with Blue Orb_105: 8278052307305485978
+      Mossy Forest Shrine with Blue Orb_106: 32617290646447218
+      Mossy Forest Shrine with Blue Orb_107: -7144448975333353533
+      Mossy Forest Shrine with Blue Orb_108: -4056972387970591473
+      Mossy Forest Shrine with Blue Orb_109: 2744266196521001617
+      Mossy Forest Shrine with Blue Orb_11: 2578978182629276213
+      Mossy Forest Shrine with Blue Orb_12: -6792527126367401040
+      Mossy Forest Shrine with Blue Orb_13: 502927463350591505
+      Mossy Forest Shrine with Blue Orb_14: -7005158145648277373
+      Mossy Forest Shrine with Blue Orb_15: 5099446910152599432
+      Mossy Forest Shrine with Blue Orb_16: -215088263583993336
+      Mossy Forest Shrine with Blue Orb_17: 5524601155745056878
+      Mossy Forest Shrine with Blue Orb_18: -4720990787173062472
+      Mossy Forest Shrine with Blue Orb_19: -1982132394603090961
+      Mossy Forest Shrine with Blue Orb_2: -4590009998680700621
+      Mossy Forest Shrine with Blue Orb_20: 4413740610790531081
+      Mossy Forest Shrine with Blue Orb_21: 2024525739019011289
+      Mossy Forest Shrine with Blue Orb_22: 8373582834831917761
+      Mossy Forest Shrine with Blue Orb_23: -4888757261781863944
+      Mossy Forest Shrine with Blue Orb_24: -1599877204187261162
+      Mossy Forest Shrine with Blue Orb_25: -1567396701981365224
+      Mossy Forest Shrine with Blue Orb_26: -7950724073308335949
+      Mossy Forest Shrine with Blue Orb_27: 8649571356043230011
+      Mossy Forest Shrine with Blue Orb_28: 1725739085439147769
+      Mossy Forest Shrine with Blue Orb_29: -7470731102755584289
+      Mossy Forest Shrine with Blue Orb_3: -5135554672071554300
+      Mossy Forest Shrine with Blue Orb_30: -8591078698783795084
+      Mossy Forest Shrine with Blue Orb_31: 6051706188187046550
+      Mossy Forest Shrine with Blue Orb_32: -4289531021314761708
+      Mossy Forest Shrine with Blue Orb_33: 8523032952070899674
+      Mossy Forest Shrine with Blue Orb_34: 2110572677607969923
+      Mossy Forest Shrine with Blue Orb_35: -8209312540928979216
+      Mossy Forest Shrine with Blue Orb_36: -8493462099358295304
+      Mossy Forest Shrine with Blue Orb_37: 7812537744274297920
+      Mossy Forest Shrine with Blue Orb_38: -6549190462943172802
+      Mossy Forest Shrine with Blue Orb_39: 236765262451163469
+      Mossy Forest Shrine with Blue Orb_4: -6035741158676062361
+      Mossy Forest Shrine with Blue Orb_40: 3868784277894907377
+      Mossy Forest Shrine with Blue Orb_41: -8979406907147792363
+      Mossy Forest Shrine with Blue Orb_42: -2168872781448143252
+      Mossy Forest Shrine with Blue Orb_43: -858642270708335793
+      Mossy Forest Shrine with Blue Orb_44: 2369711753334165510
+      Mossy Forest Shrine with Blue Orb_45: 8432569876940883274
+      Mossy Forest Shrine with Blue Orb_46: 6876122776736945726
+      Mossy Forest Shrine with Blue Orb_47: 9160216937344800661
+      Mossy Forest Shrine with Blue Orb_48: 3898816208328214980
+      Mossy Forest Shrine with Blue Orb_49: -3032134489038560468
+      Mossy Forest Shrine with Blue Orb_5: 3865155320862575645
+      Mossy Forest Shrine with Blue Orb_50: 5073910072059247832
+      Mossy Forest Shrine with Blue Orb_51: -1773481713253597781
+      Mossy Forest Shrine with Blue Orb_52: 3973302166691559722
+      Mossy Forest Shrine with Blue Orb_53: 6443643373851709263
+      Mossy Forest Shrine with Blue Orb_54: 4701749971350981242
+      Mossy Forest Shrine with Blue Orb_55: 8604775304150083129
+      Mossy Forest Shrine with Blue Orb_56: 5756261448205847444
+      Mossy Forest Shrine with Blue Orb_57: 6570993797264613818
+      Mossy Forest Shrine with Blue Orb_58: 6712467429334408892
+      Mossy Forest Shrine with Blue Orb_59: 4344592884820741220
+      Mossy Forest Shrine with Blue Orb_6: 6169913674259654266
+      Mossy Forest Shrine with Blue Orb_60: 1576003267538243996
+      Mossy Forest Shrine with Blue Orb_61: 5701192501127511287
+      Mossy Forest Shrine with Blue Orb_62: 1894944994093174963
+      Mossy Forest Shrine with Blue Orb_63: 7738421590226207771
+      Mossy Forest Shrine with Blue Orb_64: -2805033283507108071
+      Mossy Forest Shrine with Blue Orb_65: -8692029023828392980
+      Mossy Forest Shrine with Blue Orb_66: 7598711898514555456
+      Mossy Forest Shrine with Blue Orb_67: 1900639892396889925
+      Mossy Forest Shrine with Blue Orb_68: 7131841574586413880
+      Mossy Forest Shrine with Blue Orb_69: 2190174657240336229
+      Mossy Forest Shrine with Blue Orb_7: 7740419368777007837
+      Mossy Forest Shrine with Blue Orb_70: -1055452570905986149
+      Mossy Forest Shrine with Blue Orb_71: 5727461944586583888
+      Mossy Forest Shrine with Blue Orb_72: 4840345481107894898
+      Mossy Forest Shrine with Blue Orb_73: 8028937604021863288
+      Mossy Forest Shrine with Blue Orb_74: 5537200720864870239
+      Mossy Forest Shrine with Blue Orb_75: -2754685457123525390
+      Mossy Forest Shrine with Blue Orb_76: 707405126095861543
+      Mossy Forest Shrine with Blue Orb_77: 911507662007783427
+      Mossy Forest Shrine with Blue Orb_78: -4304801445334751996
+      Mossy Forest Shrine with Blue Orb_79: 1528033507570091667
+      Mossy Forest Shrine with Blue Orb_8: 6889393441716319238
+      Mossy Forest Shrine with Blue Orb_80: -7122604627400943413
+      Mossy Forest Shrine with Blue Orb_81: -8483038395183133586
+      Mossy Forest Shrine with Blue Orb_82: 16279821279327047
+      Mossy Forest Shrine with Blue Orb_83: 3411329570792234453
+      Mossy Forest Shrine with Blue Orb_84: 612843715056872556
+      Mossy Forest Shrine with Blue Orb_85: -5569165768851491923
+      Mossy Forest Shrine with Blue Orb_86: -8176498475925552147
+      Mossy Forest Shrine with Blue Orb_87: 8687778453747028730
+      Mossy Forest Shrine with Blue Orb_88: 6585924524013408817
+      Mossy Forest Shrine with Blue Orb_89: -4509331953295269617
+      Mossy Forest Shrine with Blue Orb_9: 5834928778965511731
+      Mossy Forest Shrine with Blue Orb_90: -7912220561811527675
+      Mossy Forest Shrine with Blue Orb_91: 3629089846877215629
+      Mossy Forest Shrine with Blue Orb_92: 8353107080438003515
+      Mossy Forest Shrine with Blue Orb_93: -8561397173339024179
+      Mossy Forest Shrine with Blue Orb_94: -9170803993198518581
+      Mossy Forest Shrine with Blue Orb_95: -87661339812329190
+      Mossy Forest Shrine with Blue Orb_96: -8963195886799845472
+      Mossy Forest Shrine with Blue Orb_97: 4538029709875377537
+      Mossy Forest Shrine with Blue Orb_98: 6055497447925470311
+      Mossy Forest Shrine with Blue Orb_99: -4798270176053491948
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
