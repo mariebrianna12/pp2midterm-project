@@ -31,10 +31,39 @@ public class PlayerMovement : MonoBehaviour
     // Reference to Game Over UI
     public GameObject gameOverPanel;
 
+    // How long the player is protected after being hit
+    public float invulnerabilityDuration = 2f;
+
+    // Counts down the remaining protection time
+    private float invulnerabilityTimer = 0f;
+
+    // Reference to the player's visible sprite
+    [SerializeField] private SpriteRenderer playerSprite;
+
+    // Controls how quickly the player flashes
+    [SerializeField] private float flashInterval = 0.15f;
+
+    // Stores the player's original sprite color
+    private Color originalColor;
+
+
     private void Start()
     {
+        //Get the player Rigidbody/start with max health 
         rb = GetComponent<Rigidbody2D>();
         currentHealth = maxHealth;
+
+        // NEW Find the SpriteRenderer if not assigned
+        if (playerSprite == null)
+        {
+            playerSprite = GetComponent<SpriteRenderer>();
+        }
+
+        // NEW Remember the original color
+        if (playerSprite != null)
+        {
+            originalColor = playerSprite.color;
+        }
     }
 
     private void Update()
@@ -42,6 +71,23 @@ public class PlayerMovement : MonoBehaviour
         movement.x = Input.GetAxisRaw("Horizontal");
         movement.y = Input.GetAxisRaw("Vertical");
         movement = movement.normalized;
+
+        if (invulnerabilityTimer > 0f)
+        {
+            // Reduce the timer every frame
+            invulnerabilityTimer -= Time.deltaTime;
+
+            // Update the player flashing effect
+            UpdateHitFlash();
+        }
+        else
+        {
+            // Keep timer from becoming negative
+            invulnerabilityTimer = 0f;
+
+            // Restore the player's normal appearance
+            RestorePlayerColor();
+        }
     }
 
     private void FixedUpdate()
@@ -60,19 +106,69 @@ public class PlayerMovement : MonoBehaviour
             rb.linearVelocity = Vector2.zero;
         }
     }
+
+    private void UpdateHitFlash()
+    {
+        if (playerSprite == null)
+        {
+            return;
+        }
+
+        // Alternate between normal and red
+        // while the player is temporarily protected
+        int flashStep =
+            Mathf.FloorToInt(Time.time / flashInterval);
+
+        if (flashStep % 2 == 0)
+        {
+            playerSprite.color = Color.red;
+        }
+        else
+        {
+            playerSprite.color = originalColor;
+        }
+    }
+
+    private void RestorePlayerColor()
+    {
+        if (playerSprite != null)
+        {
+            playerSprite.color = originalColor;
+        }
+    }
     public void ChangeHealth(int amount)
     {
+
+        // inside a Safe Zone, or already out of lives
+        if (amount < 0 &&
+            (isSafe || currentHealth <= 0 ||
+             invulnerabilityTimer > 0f))
+        {
+            return;
+        }
+
         int previousHealth = currentHealth;
 
         currentHealth = Mathf.Clamp(currentHealth + amount, 0, maxHealth);
 
+
+
         // Play sound only when the player actually loses health
-        if (currentHealth < previousHealth &&
-            hitAudioSource != null &&
-            playerHitSound != null)
+        if (currentHealth < previousHealth)
         {
-            hitAudioSource.PlayOneShot(playerHitSound);
+            // Begin temporary protection
+            invulnerabilityTimer = invulnerabilityDuration;
+
+            // Play the existing player hit sound
+            if (hitAudioSource != null &&
+                playerHitSound != null)
+            {
+                hitAudioSource.PlayOneShot(playerHitSound);
+            }
+
+
         }
+          
 
         // Respawn player if they were damaged
         // and still have lives remaining
@@ -97,6 +193,6 @@ public class PlayerMovement : MonoBehaviour
 
         }
 
-        Debug.Log("Health: " + currentHealth + "/" + maxHealth);
+        
     }
 }
