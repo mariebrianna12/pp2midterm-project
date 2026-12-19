@@ -4230,8 +4230,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5ca11b9bae4175b4682a5969eb76f318, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  speed: 2
-  detectionRange: 8
+  speed: 1
+  detectionRange: 5
+  patrolPointA: {fileID: 517996222}
+  patrolPointB: {fileID: 1556275498}
+  patrolStopDistance: 0.1
 --- !u!50 &279190470
 Rigidbody2D:
   serializedVersion: 5
@@ -4296,8 +4299,8 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 0.21133333}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.28866667}
-    oldSize: {x: 1, y: 1}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1.5, y: 1.5}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -4354,7 +4357,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 9
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 75f5f34dc1b5347e0b8351032682f224, type: 3}
+  m_Sprite: {fileID: 3234629978573100161, guid: f8b30c2afe165d645b54d500a9c30862, type: 3}
   m_Color: {r: 0.9245283, g: 0.11501158, b: 0.07268285, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4984,8 +4987,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5ca11b9bae4175b4682a5969eb76f318, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  speed: 2
-  detectionRange: 8
+  speed: 1
+  detectionRange: 5
+  patrolPointA: {fileID: 768847671}
+  patrolPointB: {fileID: 927909888}
+  patrolStopDistance: 0.1
 --- !u!50 &307354313
 Rigidbody2D:
   serializedVersion: 5
@@ -5050,8 +5056,8 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 0.21133333}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.28866667}
-    oldSize: {x: 1, y: 1}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1.5, y: 1.5}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -5108,7 +5114,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 9
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 75f5f34dc1b5347e0b8351032682f224, type: 3}
+  m_Sprite: {fileID: 3234629978573100161, guid: f8b30c2afe165d645b54d500a9c30862, type: 3}
   m_Color: {r: 0.9245283, g: 0.11501158, b: 0.07268285, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -9650,6 +9656,9 @@ MonoBehaviour:
   playerHitSound: {fileID: 8300000, guid: c0bc9106080053b44be3a6d95f370892, type: 3}
   playerSpawn: {fileID: 99615324}
   gameOverPanel: {fileID: 1754029424}
+  invulnerabilityDuration: 2
+  playerSprite: {fileID: 0}
+  flashInterval: 0.15
 --- !u!114 &513057970
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10118,7 +10127,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3665059727296738137, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3665059727296738137, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
       propertyPath: m_AnchorMax.y
@@ -10126,7 +10135,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3665059727296738137, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3665059727296738137, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
       propertyPath: m_AnchorMin.y
@@ -10170,11 +10179,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3665059727296738137, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 130
+      value: -130
       objectReference: {fileID: 0}
     - target: {fileID: 3665059727296738137, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -60
+      value: -45
       objectReference: {fileID: 0}
     - target: {fileID: 3665059727296738137, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -10189,8 +10198,16 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4600621473316222028, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4600621473316222028, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4600621473316222028, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 55
+      value: -165
       objectReference: {fileID: 0}
     - target: {fileID: 4600621473316222028, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -10206,7 +10223,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6473725589044618242, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 110
+      value: -110
       objectReference: {fileID: 0}
     - target: {fileID: 6473725589044618242, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -10222,7 +10239,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9007041662992155158, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: -220
       objectReference: {fileID: 0}
     - target: {fileID: 9007041662992155158, guid: cf0d50bb183332846ac52618a5e8138e, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -81799,7 +81816,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   speed: 1
-  detectionRange: 1
+  detectionRange: 5
+  patrolPointA: {fileID: 2004016428}
+  patrolPointB: {fileID: 916716983}
+  patrolStopDistance: 0.1
 --- !u!50 &2129578089
 Rigidbody2D:
   serializedVersion: 5
@@ -81864,8 +81884,8 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 0.21133333}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.28866667}
-    oldSize: {x: 1, y: 1}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1.5, y: 1.5}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -81922,7 +81942,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 9
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 75f5f34dc1b5347e0b8351032682f224, type: 3}
+  m_Sprite: {fileID: 3234629978573100161, guid: f8b30c2afe165d645b54d500a9c30862, type: 3}
   m_Color: {r: 0.9245283, g: 0.11501158, b: 0.07268285, a: 1}
   m_FlipX: 0
   m_FlipY: 0
