@@ -15,13 +15,21 @@ public class AudioSettingsController : MonoBehaviour
 
     private void Start()
     {
+        float master = PlayerPrefs.GetFloat("MasterVolume", 1f);
+        float music = PlayerPrefs.GetFloat("MusicVolume", 1f);
+        float sfx = PlayerPrefs.GetFloat("SFXVolume", 1f);
+
+        masterVolumeSlider.SetValueWithoutNotify(master);
+        musicVolumeSlider.SetValueWithoutNotify(music);
+        sfxVolumeSlider.SetValueWithoutNotify(sfx);
+
+        SetMasterVolume(master);
+        SetMusicVolume(music);
+        SetSFXVolume(sfx);
+
         masterVolumeSlider.onValueChanged.AddListener(SetMasterVolume);
         musicVolumeSlider.onValueChanged.AddListener(SetMusicVolume);
         sfxVolumeSlider.onValueChanged.AddListener(SetSFXVolume);
-
-        masterVolumeSlider.value = PlayerPrefs.GetFloat("MasterVolume", 1f);
-        musicVolumeSlider.value = PlayerPrefs.GetFloat("MusicVolume", 1f);
-        sfxVolumeSlider.value = PlayerPrefs.GetFloat("SFXVolume", 1f);
     }
 
     public void SetMasterVolume(float volume)
@@ -47,5 +55,10 @@ public class AudioSettingsController : MonoBehaviour
         return volume > 0.0001f
             ? Mathf.Log10(volume) * 20f
             : -80f;
+    }
+
+    private void OnDestroy()
+    {
+        PlayerPrefs.Save();
     }
 }
