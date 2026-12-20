@@ -1,6 +1,7 @@
 
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.EventSystems;
 
 #if UNITY_EDITOR
 using UnityEditor;
@@ -12,6 +13,56 @@ public class MainMenuController : MonoBehaviour
     [SerializeField] private GameObject optionsPanel;
     [SerializeField] private GameObject mainMenuElements;
     [SerializeField] private GameObject instructionsPanel;
+
+    [Header("Keyboard Navigation")]
+    [SerializeField] private GameObject startButton;
+    [SerializeField] private GameObject optionsBackButton;
+    [SerializeField] private GameObject instructionsBackButton;
+
+    private void Start()
+    {
+        Time.timeScale = 1f;
+
+        ShowMainMenu();
+    }
+
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            if (optionsPanel != null && optionsPanel.activeSelf)
+            {
+                CloseOptions();
+            }
+            else if (instructionsPanel != null && instructionsPanel.activeSelf)
+            {
+                CloseInstructions();
+            }
+        }
+    }
+
+    private void ShowMainMenu()
+    {
+        if (optionsPanel != null)
+            optionsPanel.SetActive(false);
+
+        if (instructionsPanel != null)
+            instructionsPanel.SetActive(false);
+
+        if (mainMenuElements != null)
+            mainMenuElements.SetActive(true);
+
+        SelectButton(startButton);
+    }
+
+    private void SelectButton(GameObject button)
+    {
+        if (button == null || EventSystem.current == null)
+            return;
+
+        EventSystem.current.SetSelectedGameObject(null);
+        EventSystem.current.SetSelectedGameObject(button);
+    }
 
     public void StartGame()
     {
@@ -29,6 +80,8 @@ public class MainMenuController : MonoBehaviour
 
         if (optionsPanel != null)
             optionsPanel.SetActive(true);
+
+        SelectButton(optionsBackButton);
     }
 
     public void CloseOptions()
@@ -36,8 +89,13 @@ public class MainMenuController : MonoBehaviour
         if (optionsPanel != null)
             optionsPanel.SetActive(false);
 
+        if (instructionsPanel != null)
+            instructionsPanel.SetActive(false);
+
         if (mainMenuElements != null)
             mainMenuElements.SetActive(true);
+
+        SelectButton(startButton);
     }
 
     public void OpenInstructions()
@@ -50,6 +108,8 @@ public class MainMenuController : MonoBehaviour
 
         if (instructionsPanel != null)
             instructionsPanel.SetActive(true);
+
+        SelectButton(instructionsBackButton);
     }
 
     public void CloseInstructions()
@@ -57,14 +117,22 @@ public class MainMenuController : MonoBehaviour
         if (instructionsPanel != null)
             instructionsPanel.SetActive(false);
 
+        if (optionsPanel != null)
+            optionsPanel.SetActive(false);
+
         if (mainMenuElements != null)
             mainMenuElements.SetActive(true);
+
+        SelectButton(startButton);
+    }
+
+    public void BackToMainMenu()
+    {
+        CloseInstructions();
     }
 
     public void QuitGame()
     {
-        Debug.Log("Quit Game");
-
 #if UNITY_EDITOR
         EditorApplication.isPlaying = false;
 #else

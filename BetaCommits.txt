@@ -1,0 +1,14 @@
+0425b21 | 2026-12-13 | Deleted the extra lives
+adbb4e8 | 2026-12-12 | Add second shrine, light sequence puzzle, and collectible orb
+930b7a8 | 2026-12-12 | Add shrine artwork and blue orb puzzle completion effect
+1f9a482 | 2026-12-11 | Added How to Play instructions screen and navigation
+b954705 | 2026-12-05 | Create UI and audio prefabs
+2c73246 | 2026-12-03 | Completed Main Menu, Audio System, and Game Over Screen functionality
+d0bf525 | 2026-11-29 | Create and style main menu UI
+592abdc | 2026-12-11 | index on itegration/main-level: f1d1701 Added How to Play instructions screen and navigation
+f1d1701 | 2026-12-11 | Added How to Play instructions screen and navigation
+46bf719 | 2026-12-08 | Added player character sprite assets
+0f50912 | 2026-12-08 | Restore Main Menu and Fix Scene Navigation
+709810e | 2026-12-08 | Restore Main Menu and Fix UI and Audio Functionality
+f088925 | 2026-12-05 | Create UI and audio prefabs
+4430c91 | 2026-12-03 | Completed Main Menu, Audio System, and Game Over Screen functionality

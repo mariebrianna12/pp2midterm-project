@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class LanternLightDirection : MonoBehaviour
@@ -25,27 +26,34 @@ public class LanternLightDirection : MonoBehaviour
 
     private void Update()
     {
+        // Do not process gameplay controls while paused.
+        if (Time.timeScale == 0f)
+            return;
+
         if (Input.GetKeyDown(toggleKey))
         {
             ToggleLantern();
         }
 
         if (Input.GetKeyDown(KeyCode.W))
-            lanternLight.transform.localRotation = Quaternion.Euler(0, 0, 0);
+            lanternLight.transform.localRotation =
+                Quaternion.Euler(0, 0, 0);
 
         if (Input.GetKeyDown(KeyCode.S))
-            lanternLight.transform.localRotation = Quaternion.Euler(0, 0, 180);
+            lanternLight.transform.localRotation =
+                Quaternion.Euler(0, 0, 180);
 
         if (Input.GetKeyDown(KeyCode.A))
-            lanternLight.transform.localRotation = Quaternion.Euler(0, 0, 90);
+            lanternLight.transform.localRotation =
+                Quaternion.Euler(0, 0, 90);
 
         if (Input.GetKeyDown(KeyCode.D))
-            lanternLight.transform.localRotation = Quaternion.Euler(0, 0, 270);
+            lanternLight.transform.localRotation =
+                Quaternion.Euler(0, 0, 270);
     }
 
     public void ToggleLantern()
     {
-        // Prevent the lantern from turning on with zero charge.
         if (!lanternIsOn && chargeUI.CurrentCharge <= 0f)
         {
             Debug.Log("Cannot turn on lantern: No charge remaining!");
