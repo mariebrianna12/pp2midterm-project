@@ -1,6 +1,7 @@
 
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.EventSystems;
 
 public class PauseMenuController : MonoBehaviour
 {
@@ -10,109 +11,156 @@ public class PauseMenuController : MonoBehaviour
     [Header("Options Menu")]
     [SerializeField] private GameObject optionsPanel;
 
-    private bool isPaused = false;
+    [Header("Pause Menu Buttons")]
+    [SerializeField] private GameObject[] pauseMenuButtons;
+
+    [Header("Options Menu Controls")]
+    [SerializeField] private GameObject firstOptionsControl;
+    [SerializeField] private GameObject optionsBackButton;
+
+    [Header("Player Control")]
+    [SerializeField] private PlayerMovement playerMovement;
+
+    private bool isPaused;
+    private bool optionsOpen;
 
     private void Start()
     {
         Time.timeScale = 1f;
         isPaused = false;
+        optionsOpen = false;
 
         if (pausePanel != null)
-        {
             pausePanel.SetActive(false);
-        }
-        else
-        {
-            Debug.LogError("Pause Panel is not assigned!");
-        }
 
         if (optionsPanel != null)
-        {
             optionsPanel.SetActive(false);
-        }
-        else
-        {
-            Debug.LogError("Options Panel is not assigned!");
-        }
+
+        if (playerMovement != null)
+            playerMovement.enabled = true;
+
+        if (EventSystem.current != null)
+            EventSystem.current.SetSelectedGameObject(null);
     }
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape))
+        if (!Input.GetKeyDown(KeyCode.Escape))
+            return;
+
+        if (optionsOpen)
         {
-            if (optionsPanel != null && optionsPanel.activeSelf)
-            {
-                CloseOptions();
-            }
-            else if (isPaused)
-            {
-                ResumeGame();
-            }
-            else
-            {
-                PauseGame();
-            }
+            CloseOptions();
         }
+        else if (isPaused)
+        {
+            ResumeGame();
+        }
+        else
+        {
+            PauseGame();
+        }
+    }
+
+    private void SelectObject(GameObject selected)
+    {
+        if (selected == null || EventSystem.current == null)
+            return;
+
+        EventSystem.current.SetSelectedGameObject(null);
+        EventSystem.current.SetSelectedGameObject(selected);
     }
 
     public void PauseGame()
     {
-        if (pausePanel == null) return;
+        if (pausePanel == null)
+            return;
 
         pausePanel.SetActive(true);
+
+        if (optionsPanel != null)
+            optionsPanel.SetActive(false);
+
         Time.timeScale = 0f;
         isPaused = true;
+        optionsOpen = false;
 
-        Debug.Log("Game Paused");
+        if (playerMovement != null)
+            playerMovement.enabled = false;
+
+        if (pauseMenuButtons != null &&
+            pauseMenuButtons.Length > 0)
+        {
+            SelectObject(pauseMenuButtons[0]);
+        }
     }
 
     public void ResumeGame()
     {
-        if (pausePanel == null) return;
+        if (pausePanel != null)
+            pausePanel.SetActive(false);
 
-        pausePanel.SetActive(false);
+        if (optionsPanel != null)
+            optionsPanel.SetActive(false);
+
         Time.timeScale = 1f;
         isPaused = false;
+        optionsOpen = false;
 
-        Debug.Log("Game Resumed");
+        if (playerMovement != null)
+            playerMovement.enabled = true;
+
+        if (EventSystem.current != null)
+            EventSystem.current.SetSelectedGameObject(null);
     }
 
     public void OpenOptions()
     {
-        if (optionsPanel == null || pausePanel == null) return;
+        if (optionsPanel == null || pausePanel == null)
+            return;
 
         pausePanel.SetActive(false);
         optionsPanel.SetActive(true);
 
-        Debug.Log("Options Opened");
+        optionsOpen = true;
+
+        SelectObject(firstOptionsControl);
     }
 
     public void CloseOptions()
     {
-        if (optionsPanel == null || pausePanel == null) return;
+        if (optionsPanel == null || pausePanel == null)
+            return;
 
         optionsPanel.SetActive(false);
         pausePanel.SetActive(true);
 
-        Debug.Log("Options Closed");
+        optionsOpen = false;
+
+        if (pauseMenuButtons != null &&
+            pauseMenuButtons.Length > 1)
+        {
+            SelectObject(pauseMenuButtons[1]);
+        }
     }
 
     public void MainMenu()
     {
         Time.timeScale = 1f;
         isPaused = false;
+        optionsOpen = false;
 
-        Debug.Log("Returning to Main Menu");
+        if (playerMovement != null)
+            playerMovement.enabled = true;
 
         SceneManager.LoadScene("MainMenu");
     }
 
     public void QuitGame()
     {
-        Debug.Log("QUIT BUTTON CLICKED!");
-
         Time.timeScale = 1f;
         isPaused = false;
+        optionsOpen = false;
 
 #if UNITY_EDITOR
         UnityEditor.EditorApplication.ExitPlaymode();
