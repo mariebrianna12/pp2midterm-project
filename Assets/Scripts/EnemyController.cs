@@ -30,6 +30,9 @@ public class EnemyController : MonoBehaviour
 
     // Private variables
     Rigidbody2D rigidbody2d;
+
+    //Referenc to the Animator
+    private Animator animator;
     
 
 
@@ -37,6 +40,9 @@ public class EnemyController : MonoBehaviour
     void Start()
     {
         rigidbody2d = GetComponent<Rigidbody2D>();
+
+        //Get the animator attached to Shadowcreature
+        animator = GetComponent<Animator>();
 
         // Find the player using the player tag
         GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
@@ -149,6 +155,13 @@ public class EnemyController : MonoBehaviour
         // Damage the player if found
         if (playerScript != null && !playerScript.isSafe)
         {
+            //Play the SC attack animation
+            if (animator != null)
+            {
+                animator.SetTrigger("attack");
+            }
+
+            //keep the damage system
             playerScript.ChangeHealth(-1);
         }
 

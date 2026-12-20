@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using System.Collections;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -27,6 +28,12 @@ public class PlayerMovement : MonoBehaviour
 
     // Respawn point assigned in unity
     public Transform playerSpawn;
+
+    // Wait briefly before respawning after damage
+    [SerializeField] private float respawnDelay = 0.75f;
+
+    //Tracks whether the player is waiting to respawn
+    private bool isRespawning = false;
 
     // Reference to Game Over UI
     public GameObject gameOverPanel;
@@ -68,9 +75,17 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
-        movement.x = Input.GetAxisRaw("Horizontal");
-        movement.y = Input.GetAxisRaw("Vertical");
-        movement = movement.normalized;
+        //Prevent player movement while waiting to respawn
+        if (isRespawning)
+        {
+            movement = Vector2.zero;
+        }
+        else
+        {
+            movement.x = Input.GetAxisRaw("Horizontal");
+            movement.y = Input.GetAxisRaw("Vertical");
+            movement = movement.normalized;
+        }
 
         if (invulnerabilityTimer > 0f)
         {
@@ -105,6 +120,29 @@ public class PlayerMovement : MonoBehaviour
             // Stop any movement after respawning
             rb.linearVelocity = Vector2.zero;
         }
+
+    }
+
+
+    // Wait briefly so the Shadow Creature's attack
+    // animation can be seen before the player respawns
+    private IEnumerator DelayedRespawn()
+    {
+        // Prevent player movement during the delay
+        isRespawning = true;
+
+        // Stop the player's current movement
+        movement = Vector2.zero;
+        rb.linearVelocity = Vector2.zero;
+
+        // Wait before returning to PlayerSpawn
+        yield return new WaitForSeconds(respawnDelay);
+
+        // Return the player to the spawn location
+        RespawnPlayer();
+
+        // Allow player movement again
+        isRespawning = false;
     }
 
     private void UpdateHitFlash()
@@ -168,13 +206,14 @@ public class PlayerMovement : MonoBehaviour
 
 
         }
-          
+
 
         // Respawn player if they were damaged
         // and still have lives remaining
-        if (amount < 0 && currentHealth > 0)
+        if (currentHealth < previousHealth &&
+    currentHealth > 0)
         {
-            RespawnPlayer();
+            StartCoroutine(DelayedRespawn());
         }
 
         //  Game Over condition
