@@ -107,6 +107,13 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
+        // Stop player physics movement when the game is paused
+        if (Time.timeScale == 0f)
+        {
+            rb.linearVelocity = Vector2.zero;
+            return;
+        }
+
         rb.MovePosition(rb.position + movement * speed * Time.fixedDeltaTime);
     }
 
