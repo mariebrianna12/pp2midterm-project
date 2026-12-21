@@ -56,7 +56,7 @@ public class CentralShrineActivation : MonoBehaviour
 
         Debug.Log("Central Shrine activated!");
 
-        ForestExit exit = FindFirstObjectByType<ForestExit>();
+        ForestExit exit = FindAnyObjectByType<ForestExit>();
 
         if(exit != null)
         {

@@ -35,22 +35,34 @@ public class LanternLightDirection : MonoBehaviour
             ToggleLantern();
         }
 
-        if (Input.GetKeyDown(KeyCode.W))
-            lanternLight.transform.localRotation =
-                Quaternion.Euler(0, 0, 0);
+        // Read the same movement axes as PlayerMovement
+        float horizontal = Input.GetAxisRaw("Horizontal");
+        float vertical = Input.GetAxisRaw("Vertical");
 
-        if (Input.GetKeyDown(KeyCode.S))
-            lanternLight.transform.localRotation =
-                Quaternion.Euler(0, 0, 180);
+        // Create a movement direction
+        Vector2 direction = new Vector2(horizontal, vertical);
 
-        if (Input.GetKeyDown(KeyCode.A))
-            lanternLight.transform.localRotation =
-                Quaternion.Euler(0, 0, 90);
+        // Only rotate when the player is moving
+        if (direction.sqrMagnitude > 0.01f)
+        {
+            // Calculate the direction angle
+            float angle = Mathf.Atan2(
+                direction.y,
+                direction.x
+            ) * Mathf.Rad2Deg;
 
-        if (Input.GetKeyDown(KeyCode.D))
+            // Your existing flashlight points UP
+            // when its rotation is zero.
+            // Subtract 90 degrees to align the light.
+            angle -= 90f;
+
+            // Rotate only the lantern light,
+            // not the PlayerCharacter
             lanternLight.transform.localRotation =
-                Quaternion.Euler(0, 0, 270);
+                Quaternion.Euler(0f, 0f, angle);
+        }
     }
+
 
     public void ToggleLantern()
     {
